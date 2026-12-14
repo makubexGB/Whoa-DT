@@ -1,0 +1,114 @@
+[
+  {
+    "classId": "warrior",
+    "mode": "pve_farming",
+    "topSource": "Plantilla Base (Editar con meta actual)",
+    "labels": {
+      "es": { "className": "Guerrero", "modeName": "PvE / Farmeo" },
+      "en": { "className": "Warrior", "modeName": "PvE / Farming" },
+      "pt": { "className": "Guerreiro", "modeName": "PvE / Farm" }
+    },
+    "build": {
+      "setAffixes": {
+        "es": ["Daño de Habilidad %", "Probabilidad Crítica %", "Daño Crítico %"],
+        "en": ["Skill DMG %", "Crit Rate %", "Crit DMG %"],
+        "pt": ["Dano de Habilidade %", "Taxa Crítica %", "Dano Crítico %"]
+      },
+      "setEnchants": {
+        "es": ["Encantamiento Principal Lv.MAX", "Daño en Área / Velocidad"],
+        "en": ["Primary Enchant Lv.MAX", "AoE DMG / Haste"],
+        "pt": ["Encantamento Principal Lv.MAX", "Dano em Área / Velocidade"]
+      },
+      "inscriptions": {
+        "es": ["Núcleo: Limpieza Rápida", "Soporte: Eco de Habilidad"],
+        "en": ["Core: Rapid Clear", "Support: Skill Echo"],
+        "pt": ["Núcleo: Limpeza Rápida", "Suporte: Eco de Habilidade"]
+      },
+      "badges": {
+        "es": ["Insignia de Ofensiva", "Insignia de Enfriamiento"],
+        "en": ["Offense Badge", "Cooldown Badge"],
+        "pt": ["Insígnia Ofensiva", "Insígnia de Recarga"]
+      },
+      "pets": [
+        { "id": "meteor", "role": { "es": "DPS Principal", "en": "Main DPS", "pt": "DPS Principal" } },
+        { "id": "light_howl", "role": { "es": "Buff de Daño", "en": "Damage Buff", "pt": "Buff de Dano" } },
+        { "id": "bigfoot", "role": { "es": "Supervivencia", "en": "Sustain/Def", "pt": "Sobrevivência" } }
+      ],
+      "petEmblems": {
+        "es": ["Emblema Crítico", "Emblema de Ataque", "Emblema de Velocidad"],
+        "en": ["Crit Emblem", "Attack Emblem", "Haste Emblem"],
+        "pt": ["Emblema Crítico", "Emblema de Ataque", "Emblema de Velocidade"]
+      },
+      "specialization": {
+        "es": "Rama Farmeo / Limpieza (ajustar puntos)",
+        "en": "Farming / Clear Tree (adjust points)",
+        "pt": "Ramo Farm / Limpeza (ajustar pontos)"
+      },
+      "magicStones": {
+        "es": ["Piedra de Daño", "Piedra de Velocidad"],
+        "en": ["Damage Stone", "Haste Stone"],
+        "pt": ["Pedra de Dano", "Pedra de Velocidade"]
+      }
+    },
+    "images": {
+      "classBanner": "assets/classes/warrior_banner.png",
+      "petIcons": ["assets/pets/meteor.png", "assets/pets/light_howl.png", "assets/pets/bigfoot.png"]
+    }
+  },
+  {
+    "classId": "warrior",
+    "mode": "boss_pvp",
+    "topSource": "Plantilla Base (Editar con meta actual)",
+    "labels": {
+      "es": { "className": "Guerrero", "modeName": "Boss / PvP" },
+      "en": { "className": "Warrior", "modeName": "Boss / PvP" },
+      "pt": { "className": "Guerreiro", "modeName": "Boss / PvP" }
+    },
+    "build": {
+      "setAffixes": {
+        "es": ["Daño Crítico %", "Penetración / Defensa", "Reducción de Daño %"],
+        "en": ["Crit DMG %", "Penetration / Defense", "DMG Reduction %"],
+        "pt": ["Dano Crítico %", "Penetração / Defesa", "Redução de Dano %"]
+      },
+      "setEnchants": {
+        "es": ["Encantamiento Principal Lv.MAX", "Resistencia / Burst"],
+        "en": ["Primary Enchant Lv.MAX", "Resist / Burst"],
+        "pt": ["Encantamento Principal Lv.MAX", "Resistência / Burst"]
+      },
+      "inscriptions": {
+        "es": ["Núcleo: Impacto Crítico", "Soporte: Supervivencia"],
+        "en": ["Core: Crit Impact", "Support: Survival"],
+        "pt": ["Núcleo: Impacto Crítico", "Suporte: Sobrevivência"]
+      },
+      "badges": {
+        "es": ["Insignia de Duelo", "Insignia de Precisión"],
+        "en": ["Duel Badge", "Precision Badge"],
+        "pt": ["Insígnia de Duelo", "Insígnia de Precisão"]
+      },
+      "pets": [
+        { "id": "meteor", "role": { "es": "DPS Principal", "en": "Main DPS", "pt": "DPS Principal" } },
+        { "id": "light_howl", "role": { "es": "Buff de Daño", "en": "Damage Buff", "pt": "Buff de Dano" } },
+        { "id": "bigfoot", "role": { "es": "Supervivencia", "en": "Sustain/Def", "pt": "Sobrevivência" } }
+      ],
+      "petEmblems": {
+        "es": ["Emblema Crítico", "Emblema de Ataque", "Emblema de Velocidad"],
+        "en": ["Crit Emblem", "Attack Emblem", "Haste Emblem"],
+        "pt": ["Emblema Crítico", "Emblema de Ataque", "Emblema de Velocidade"]
+      },
+      "specialization": {
+        "es": "Rama Boss / Duelo (ajustar puntos)",
+        "en": "Boss / Duel Tree (adjust points)",
+        "pt": "Ramo Boss / Duelo (ajustar pontos)"
+      },
+      "magicStones": {
+        "es": ["Piedra de Penetración", "Piedra de Defensa"],
+        "en": ["Penetration Stone", "Defense Stone"],
+        "pt": ["Pedra de Penetração", "Pedra de Defesa"]
+      }
+    },
+    "images": {
+      "classBanner": "assets/classes/warrior_banner.png",
+      "petIcons": ["assets/pets/meteor.png", "assets/pets/light_howl.png", "assets/pets/bigfoot.png"]
+    }
+  }
+      ]
